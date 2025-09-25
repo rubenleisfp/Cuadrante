@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Cuadrante</string>
+    <string name="third_title">a</string>
+    <string name="third_description">a</string>
+    <string name="fourth_description">a\n</string>
+    <string name="fourth_title">a</string>
+    <string name="first_description">a</string>
+    <string name="first_title">Primer titulo</string>
+    <string name="second_title">a</string>
+    <string name="second_description">a</string>
+</resources>
